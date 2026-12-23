@@ -11,6 +11,12 @@ return {
         ft = { "markdown", "opencode_output" },
       },
     },
-    opts = {},
+    opts = {
+      keymap = {
+        editor = {
+          ["<leader>oa"] = { "open_input", desc = "Open AI (OpenCode) input" },
+        },
+      },
+    },
   },
 }
